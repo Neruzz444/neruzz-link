@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neruzz444 | Social Links</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{min-height:100%}
+body{
+min-height:100vh;
+font-family:Arial,Helvetica,sans-serif;
+color:#fff;
+display:flex;
+justify-content:center;
+padding:40px 15px;
+overflow-x:hidden;
+background:
+radial-gradient(circle at 50% 0%,#3b3b3b 0%,#202020 32%,#0d0d0d 70%,#050505 100%);
+}
+body:before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 15% 20%,rgba(255,255,255,.06),transparent 28%),
+radial-gradient(circle at 85% 70%,rgba(255,255,255,.04),transparent 30%);
+pointer-events:none;
+}
+.container{width:100%;max-width:650px;text-align:center;position:relative;z-index:1}
+.profile{margin-bottom:30px;animation:profileIn .8s ease both}
+.avatar{
+width:110px;height:110px;margin:auto;border-radius:50%;
+padding:4px;
+background:linear-gradient(135deg,#ffffff,#777777,#222222);
+box-shadow:0 0 20px rgba(255,255,255,.16),0 0 45px rgba(255,255,255,.08);
+animation:glow 3s ease-in-out infinite;
+}
+.avatar img{width:100%;height:100%;display:block;object-fit:cover;border-radius:50%;border:2px solid #111}
+.profile h1{margin-top:16px;font-size:clamp(26px,5vw,34px)}
+.username{margin-top:5px;color:#aaa;font-size:14px}
+.bio{margin-top:12px;color:#ddd;font-size:14px;line-height:1.6}
+.links{display:flex;flex-direction:column;gap:14px}
+.link{
+position:relative;width:100%;min-height:66px;padding:15px 55px;
+display:flex;align-items:center;justify-content:center;
+border-radius:16px;text-decoration:none;color:#fff;
+background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(70,70,70,.12));
+border:1px solid rgba(255,255,255,.15);
+backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+box-shadow:0 6px 20px rgba(0,0,0,.35);
+opacity:0;animation:linkIn .6s ease forwards;
+transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.link:nth-child(1){animation-delay:.1s}.link:nth-child(2){animation-delay:.2s}
+.link:nth-child(3){animation-delay:.3s}.link:nth-child(4){animation-delay:.4s}
+.logo{position:absolute;left:18px;width:30px;height:30px;object-fit:contain}
+.link-text{font-size:16px;font-weight:700}
+@media (hover:hover){
+.link:hover{transform:translateY(-3px) scale(1.01);background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(90,90,90,.18));box-shadow:0 12px 28px rgba(0,0,0,.45)}
+.link:hover .logo{transform:scale(1.1)}
+}
+.link:active{transform:scale(.94);background:rgba(255,255,255,.2)}
+footer{margin-top:28px;color:#777;font-size:12px;animation:fade .8s ease .8s both}
+@keyframes profileIn{from{opacity:0;transform:translateY(-20px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes linkIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes glow{0%,100%{box-shadow:0 0 18px rgba(255,255,255,.12),0 0 35px rgba(255,255,255,.05)}50%{box-shadow:0 0 28px rgba(255,255,255,.25),0 0 55px rgba(255,255,255,.1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media(max-width:480px){
+body{padding:28px 12px}.avatar{width:95px;height:95px}.profile h1{font-size:26px}
+.bio{font-size:13px}.links{gap:12px}.link{min-height:60px;padding:14px 40px 14px 50px}.logo{left:14px;width:27px;height:27px}.link-text{font-size:14px}
+}
+@media(max-width:350px){.link-text{font-size:13px}}
+@media(min-width:1000px){body{padding-top:55px}.container{max-width:680px}.avatar{width:120px;height:120px}.link{min-height:70px}}
+</style>
+</head>
+<body>
+<main class="container">
+<section class="profile">
+<div class="avatar"><img src="profil neruzz.svg" alt="Neruzz444"></div>
+<h1>Neruzz444</h1>
+<p class="username">@neruzz444</p>
+<p class="bio">🎮 Minecraft Creator<br>🔥 Gaming • Survival • Entertainment<br>Ikuti semua sosial media aku!</p>
+</section>
+
+<section class="links">
+<a class="link" href="https://youtube.com/@neruzz444?si=XyDCDJB8A5cnj9bd" target="_blank" rel="noopener noreferrer">
+<img class="logo" src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube"><span class="link-text">YouTube — Neruzz444</span>
+</a>
+<a class="link" href="https://whatsapp.com/channel/0029VbC47RMDzgTJ23hRgb0T" target="_blank" rel="noopener noreferrer">
+<img class="logo" src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp"><span class="link-text">Ikuti Saluran Nerawr 🦖</span>
+</a>
+<a class="link" href="https://www.tiktok.com/@neruzz444" target="_blank" rel="noopener noreferrer">
+<img class="logo" src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok"><span class="link-text">TikTok — @neruzz444</span>
+</a>
+<a class="link" href="https://sociabuzz.com/neruzzsukakucing/tribe" target="_blank" rel="noopener noreferrer">
+<img class="logo" src="sociabuzz.svg" alt="Sociabuzz"><span class="link-text">Support Aku di Sociabuzz</span>
+</a>
+</section>
+
+<footer>© 2026 Neruzz444</footer>
+</main>
+
+<audio id="clickSound" preload="auto">
+    <source src="click.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const clickSound = document.getElementById("clickSound");
+
+document.querySelectorAll(".link").forEach(link => {
+    link.addEventListener("click", function () {
+        clickSound.currentTime = 0;
+        clickSound.play();
+    });
+});
+</script>
+
+</body>
+</html>
